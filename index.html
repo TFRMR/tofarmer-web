@@ -137,37 +137,37 @@
 </style>
 
 <div class="tf-wrapper">
-  <!-- MODAL PENDAFTARAN -->
-  <div id="modal-daftar" class="modal-daftar">
+  <!--MODAL PENDAFTARAN-->
+  <div class="modal-daftar" id="modal-daftar">
     <div class="modal-content">
-      <div id="step-1" class="step-box active">
-        <h4 style="color:var(--cyan); margin-top:0;">1. SYARAT & PANDUAN</h4>
+      <div class="step-box active" id="step-1">
+        <h4 style="color: var(--cyan); margin-top: 0px;">1. SYARAT &amp; PANDUAN</h4>
         <div class="syarat-teks">
-          Selamat datang di Ekosistem ToFarmer.<br><br>
-          <strong>ATURAN :</strong><br>
-          1. Kuota terbatas hanya untuk 20 orang.<br>
-          2. Jaga kebersihan Mading (Dilarang spam/iklan).<br>
-          3. Gunakan identitas asli.<br>
-          4. Akun baru mendapatkan foto profil default.<br><br>
-          <strong>VERIFIKASI & FOTO:</strong> Hubungi Admin melalui tombol <strong>SUPPORT</strong>.
+          Selamat datang di Ekosistem ToFarmer.<br /><br />
+          <strong>ATURAN :</strong><br />
+          1. Kuota terbatas hanya untuk 20 orang.<br />
+          2. Jaga kebersihan Mading (Dilarang spam/iklan).<br />
+          3. Gunakan identitas asli.<br />
+          4. Akun baru mendapatkan foto profil default.<br /><br />
+          <strong>VERIFIKASI &amp; FOTO:</strong> Hubungi Admin melalui tombol <strong>SUPPORT</strong>.
         </div>
-        <button class="tf-btn" onclick="nextStep(2)">SAYA SETUJU & LANJUT</button>
-        <button onclick="tutupModal()" style="background:none; border:none; color:#666; width:100%; margin-top:10px; cursor:pointer; font-size:10px;">BATAL</button>
+        <button class="tf-btn" onclick="nextStep(2)">SAYA SETUJU &amp; LANJUT</button>
+        <button onclick="tutupModal()" style="background: none; border-color: currentcolor; border-image: initial; border-style: none; border-width: medium; border: none; color: #666666; cursor: pointer; font-size: 10px; margin-top: 10px; width: 100%;">BATAL</button>
       </div>
-      <div id="step-2" class="step-box">
-        <h4 style="color:var(--cyan); margin-top:0;">2. ISI DATA DIRI</h4>
-        <input type="text" id="reg-nama" placeholder="Nama Asli" class="tf-input">
-        <input type="text" id="reg-user" placeholder="Nickname (Username)" class="tf-input">
-        <input type="password" id="reg-pass" placeholder="Password" class="tf-input">
+      <div class="step-box" id="step-2">
+        <h4 style="color: var(--cyan); margin-top: 0px;">2. ISI DATA DIRI</h4>
+        <input class="tf-input" id="reg-nama" type="text" />
+        <input class="tf-input" id="reg-user" placeholder="Nickname (Username)" type="text" />
+        <input class="tf-input" id="reg-pass" type="password" />
         <button class="tf-btn" id="btn-proses-daftar" onclick="prosesDaftar()">DAFTAR</button>
-        <button onclick="nextStep(1)" style="background:none; border:none; color:#666; width:100%; margin-top:10px; cursor:pointer; font-size:10px;">KEMBALI</button>
+        <button onclick="nextStep(1)" style="background: none; border-color: currentcolor; border-image: initial; border-style: none; border-width: medium; border: none; color: #666666; cursor: pointer; font-size: 10px; margin-top: 10px; width: 100%;">KEMBALI</button>
       </div>
     </div>
   </div>
 
-  <!-- SECTION: BERANDA -->
+  <!--SECTION: BERANDA-->
   <div id="section-list">
-    <div style="padding: 20px 20px 0 20px; color: var(--cyan); font-size: 12px; font-weight: bold; display:flex; justify-content:space-between; align-items:center;">
+    <div style="align-items: center; color: var(--cyan); display: flex; font-size: 12px; font-weight: bold; justify-content: space-between; padding: 20px 20px 0px;">
       <span>📡 TOFARMER NETWORK</span>
       <button id="btn-buka-daftar" onclick="bukaModal()">+ GABUNG EKOSISTEM</button>
     </div>
@@ -175,57 +175,57 @@
     <div id="all-profiles-grid"></div>
 
     <div class="social-grid-single">
-        <span style="color:var(--magenta); font-size:12px; font-weight:bold;">📡 TITIK KUMPUL</span>
-        <div id="list-mading-container" onmouseover="isPausingChat=true" onmouseout="isPausingChat=false">
+        <span color="var(--magenta)" style="font-size: 12px; font-weight: bold;">📡 TITIK KUMPUL</span>
+        <div id="list-mading-container" onmouseout="isPausingChat=false" onmouseover="isPausingChat=true">
             <div id="list-mading"></div>
         </div>
-        <div style="display:flex; gap:5px; margin-top:10px;">
-          <input type="text" id="msg-mading" placeholder="Ketik pesan..." class="tf-input" style="margin:0;">
-          <button class="tf-btn" onclick="kirimPesan('GLOBAL')" style="width:70px; margin:0;">KIRIM</button>
+        <div style="display: flex; gap: 5px; margin-top: 10px;">
+          <input class="tf-input" id="msg-mading" style="margin: 0px;" type="text" />
+          <button class="tf-btn" onclick="kirimPesan('GLOBAL')" style="margin: 0px; width: 70px;">KIRIM</button>
         </div>
     </div>
   </div>
 
-  <!-- SECTION: DETAIL PROFIL -->
-  <div id="section-detail" style="display:none;">
-    <button onclick="showList()" class="btn-back-glow">← KEMBALI KE BERANDA</button>
+  <!--SECTION: DETAIL PROFIL-->
+  <div id="section-detail" style="display: none;">
+    <button class="btn-back-glow" onclick="showList()">← KEMBALI KE BERANDA</button>
     <div class="tf-header">
-      <div id="v-rank" class="tf-rank">--</div>
-      <img id="v-foto" class="tf-foto" src="" />
-      <div style="flex: 1;">
-        <h3 id="v-nickname" style="margin:0; color:var(--cyan); font-size: 18px;">@...</h3>
-        <p style="font-size:10px; margin:8px 0 0 0; opacity:0.9; color:var(--magenta);">POWER SCORE: <span id="v-power">0</span>%</p>
+      <div class="tf-rank" id="v-rank">--</div>
+      <img class="tf-foto" id="v-foto" src="" />
+      <div style="flex: 1 1 0%;">
+        <h3 id="v-nickname" style="color: var(--cyan); font-size: 18px; margin: 0px;">@...</h3>
+        <p style="color: var(--magenta); font-size: 10px; margin: 8px 0px 0px; opacity: 0.9;">POWER SCORE: <span id="v-power">0</span>%</p>
       </div>
     </div>
     <div class="tf-stats-grid">
-      <div class="stat-item"><span class="stat-label">LEVEL</span><span id="v-level" class="stat-value">0</span></div>
-      <div class="stat-item"><span class="stat-label">XP</span><span id="v-xp" class="stat-value">0</span></div>
-      <div class="stat-item"><span class="stat-label">TOF ASSET</span><span id="v-tof" class="stat-value">0</span></div>
-      <div class="stat-item"><span class="stat-label">RANK</span><span id="v-rank-text" class="stat-value">--</span></div>
+      <div class="stat-item"><span class="stat-label">LEVEL</span><span class="stat-value" id="v-level">0</span></div>
+      <div class="stat-item"><span class="stat-label">XP</span><span class="stat-value" id="v-xp">0</span></div>
+      <div class="stat-item"><span class="stat-label">TOF ASSET</span><span class="stat-value" id="v-tof">0</span></div>
+      <div class="stat-item"><span class="stat-label">RANK</span><span class="stat-value" id="v-rank-text">--</span></div>
     </div>
-    <div class="tf-status-box"><span style="font-size:9px; color:var(--magenta);">#CatatanHidup:</span><br><span id="v-status">...</span></div>
-    <div id="list-komen-profil" style="margin: 0 20px;"></div>
-    <div style="padding:10px 20px 20px 20px; display:flex; gap:5px;">
-      <input type="text" id="msg-profil" placeholder="Balas..." class="tf-input" style="margin:0;">
-      <button class="tf-btn" onclick="kirimPesan(current_view_user)" style="width:80px; margin:0;">Komentar</button>
+    <div class="tf-status-box"><span color="var(--magenta)" style="font-size: 9px;">#CatatanHidup:</span><br /><span id="v-status">...</span></div>
+    <div id="list-komen-profil" style="margin: 0px 20px;"></div>
+    <div style="display: flex; gap: 5px; padding: 10px 20px 20px;">
+      <input class="tf-input" id="msg-profil" style="margin: 0px;" type="text" />
+      <button class="tf-btn" onclick="kirimPesan(current_view_user)" style="margin: 0px; width: 80px;">Komentar</button>
     </div>
   </div>
 
-  <!-- AUTH PANEL -->
-  <div id="panel-login-box" class="locked-feature">
-    <button onclick="toggleAuth()" class="tf-btn" style="width:auto; padding:5px 20px; font-size:11px;">LOGIN</button>
-    <div id="auth-form" style="display:none; margin-top:15px;">
-      <input type="text" id="user-in" placeholder="Username" class="tf-input">
-      <input type="password" id="pass-in" placeholder="Password" class="tf-input">
+  <!--AUTH PANEL-->
+  <div class="locked-feature" id="panel-login-box">
+    <button class="tf-btn" onclick="toggleAuth()" style="font-size: 11px; padding: 5px 20px; width: auto;">LOGIN</button>
+    <div id="auth-form" style="display: none; margin-top: 15px;">
+      <input class="tf-input" id="user-in" type="text" />
+      <input class="tf-input" id="pass-in" type="password" />
       <button class="tf-btn" onclick="prosesLogin()">MASUK SISTEM</button>
     </div>
   </div>
 
-  <!-- ADMIN PANEL -->
-  <div id="panel-admin" class="admin-panel">
-    <div style="text-align: right; display: flex; justify-content: flex-end; gap: 8px;">
-        <button onclick="gantiPassword()" class="btn-kecil">GANTI PASSWORD</button>
-        <button onclick="logout()" class="btn-kecil">LOGOUT</button>
+  <!--ADMIN PANEL-->
+  <div class="admin-panel" id="panel-admin">
+    <div style="display: flex; gap: 8px; justify-content: flex-end; text-align: right;">
+        <button class="btn-kecil" onclick="gantiPassword()">GANTI PASSWORD</button>
+        <button class="btn-kecil" onclick="logout()">LOGOUT</button>
     </div>
   </div>
 </div>
@@ -257,25 +257,41 @@
   };
 
   function gantiPassword() {
-      const user = localStorage.getItem("tf_user");
-      const passLama = localStorage.getItem("tf_pass");
-      const passBaru = prompt("Masukkan Password Baru:");
-      
-      if (!passBaru) return;
-      if (passBaru.length < 4) return alert("Password terlalu pendek!");
+    const user = localStorage.getItem("tf_user");
 
-      fetch(`${URL_API}?action=update&username=${encodeURIComponent(user)}&password=${encodeURIComponent(passLama)}&new_pass=${encodeURIComponent(passBaru)}`)
-          .then(r => r.json())
-          .then(res => {
-              if (res.result === "Success") {
-                  alert("Password berhasil diperbarui di ekosistem! Silakan login ulang.");
-                  logout();
-              } else {
-                  alert("Gagal: " + (res.error || res.result));
-              }
-          })
-          .catch(err => alert("Error koneksi: " + err));
-  }
+    // Minta password lama lagi (lebih aman)
+    const passLama = prompt("Masukkan Password Lama:");
+    if (!passLama) return;
+
+    // Password baru
+    const passBaru = prompt("Masukkan Password Baru:");
+    if (!passBaru) return;
+
+    // Validasi sederhana
+    if (passBaru.length < 4) {
+        return alert("Password terlalu pendek! Minimal 4 karakter.");
+    }
+
+    // Kirim ke API
+    fetch(`${URL_API}?action=update&username=${encodeURIComponent(user)}&password=${encodeURIComponent(passLama)}&new_pass=${encodeURIComponent(passBaru)}`)
+        .then(r => r.json())
+        .then(res => {
+            if (res.result === "Success") {
+
+                // Hapus login lama
+                localStorage.removeItem("tf_user");
+
+                alert("Password berhasil diperbarui! Silakan login ulang.");
+                location.reload();
+
+            } else {
+                alert("Gagal: Password lama salah atau terjadi kesalahan.");
+            }
+        })
+        .catch(err => {
+            alert("Error koneksi: " + err);
+        });
+}
 
   function prosesDaftar() {
     const nama = document.getElementById("reg-nama").value.trim();
@@ -297,7 +313,14 @@
   }
 
   function fetchAllProfiles() {
-    fetch(`${URL_API}?action=get_all`).then(r => r.json()).then(data => { 
+    fetch(`${URL_API}?action=get_all`)
+.then(r => r.json())
+.then(data => {
+
+    if (!Array.isArray(data)) {
+        console.error("Data user invalid:", data);
+        return;
+    }
         ALL_USERS = data; 
         renderGrid(data); 
         const total = data.reduce((sum, u) => sum + (parseInt(u.tof) || 0), 0);
@@ -376,32 +399,49 @@
   function toggleAuth() { const x = document.getElementById("auth-form"); x.style.display = (x.style.display === "none") ? "block" : "none"; }
 
   function prosesLogin() { 
-      const uInput = document.getElementById("user-in").value.trim();
-      const pInput = document.getElementById("pass-in").value.trim();
-      const userValid = ALL_USERS.find(user => 
-          user.username.toLowerCase() === uInput.toLowerCase() && 
-          user.password === pInput
-      );
+    const uInput = document.getElementById("user-in").value.trim();
+    const pInput = document.getElementById("pass-in").value.trim();
 
-      if (userValid) {
-          localStorage.setItem("tf_user", userValid.username); 
-          localStorage.setItem("tf_pass", pInput); 
-          alert("Login Berhasil! Selamat datang, " + userValid.username);
-          location.reload(); 
-      } else {
-          alert("LOGIN GAGAL: Username atau Password salah!");
-          document.getElementById("pass-in").value = "";
-      }
-  }
+    if (!uInput || !pInput) {
+        return alert("Username & Password wajib diisi!");
+    }
+
+    fetch(`${URL_API}?action=login&username=${encodeURIComponent(uInput)}&password=${encodeURIComponent(pInput)}`)
+    .then(r => r.json())
+    .then(res => {
+
+        if (res.result === "Success") {
+
+            localStorage.setItem("tf_user", res.user.username);
+
+            alert("Login Berhasil! Selamat datang, " + res.user.username);
+            location.reload();
+
+        } else {
+
+            alert("LOGIN GAGAL: Username atau Password salah!");
+            document.getElementById("pass-in").value = "";
+
+        }
+    })
+    .catch(err => {
+        alert("Error koneksi: " + err);
+    });
+}
 
   function checkAuthStatus() {
-      const savedUser = localStorage.getItem("tf_user");
-      if(savedUser) {
-          document.getElementById("panel-login-box").style.display = "none";
-          document.getElementById("panel-admin").style.display = "block";
-          document.getElementById("btn-buka-daftar").style.display = "none";
-      }
-  }
+    const savedUser = localStorage.getItem("tf_user");
+
+    if (savedUser) {
+        document.getElementById("panel-login-box").style.display = "none";
+        document.getElementById("panel-admin").style.display = "block";
+        document.getElementById("btn-buka-daftar").style.display = "none";
+    } else {
+        document.getElementById("panel-login-box").style.display = "block";
+        document.getElementById("panel-admin").style.display = "none";
+        document.getElementById("btn-buka-daftar").style.display = "inline-block";
+    }
+}
 
   function logout() { localStorage.clear(); location.reload(); }
 </script>
